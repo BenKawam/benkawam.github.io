@@ -560,3 +560,19 @@ strong {
   font-weight: 400;
   color: #756e5a;
 }
+
+.research-figure-diary {
+  margin: 0;
+}
+
+.research-figure-diary .research-img-diary {
+  display: block;
+  margin-bottom: 0;
+}
+
+.research-figure-diary .research-caption-diary {
+  margin: 6px 0 0 0;
+  padding: 0;
+  font-size: 1.6rem;
+  color: #807f79 !important;
+}
