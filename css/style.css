@@ -576,3 +576,8 @@ strong {
   font-size: 1.6rem;
   color: #807f79 !important;
 }
+
+.research-figure-diary .research-caption-diary em {
+  font-style: italic !important;
+  color: inherit !important;
+}
